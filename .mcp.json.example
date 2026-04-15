@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy file này thành .mcp.json rồi điền credentials của bạn. File .mcp.json thực sẽ KHÔNG được commit (đã có trong .gitignore). Xem SETUP.md để biết cách lấy các key.",
+  "mcpServers": {
+    "nanobanana": {
+      "command": "uvx",
+      "args": [
+        "nanobanana-mcp-server@latest"
+      ],
+      "env": {
+        "GEMINI_API_KEY": "YOUR_GEMINI_API_KEY_HERE",
+        "IMAGE_OUTPUT_DIR": "./creative"
+      }
+    },
+    "facebook": {
+      "command": "node",
+      "args": [
+        "ABSOLUTE_PATH_TO/facebook-mcp/index.js"
+      ],
+      "env": {
+        "FB_PAGE_TOKEN": "YOUR_FACEBOOK_PAGE_TOKEN_HERE",
+        "FB_PAGE_ID": "YOUR_FACEBOOK_PAGE_ID_HERE"
+      }
+    }
+  }
+}

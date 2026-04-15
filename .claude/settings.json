@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ':*)",
+      "Bash(python plan/gen_plan_apr2026.py)",
+      "Bash(cmd /c \"dir /AL C:\\\\Users\\\\ThuPHT\\\\.claude\\\\skills\\\\kvtm-planning-generator\")",
+      "Bash(cmd /c \"dir C:\\\\Users\\\\ThuPHT\\\\.claude\\\\skills\\\\kvtm-planning-generator\")",
+      "Bash(python3 -c ':*)",
+      "Edit(~/.claude/skills/kvtm-social-creative-designer/**)",
+      "Bash(cp -r \"C:/Users/ThuPHT/.claude/skills/kvtm-social-creative-designer\" \"c:/AI Agent Marketing Team/KVTM/Community/skills/\")",
+      "Bash(rm -rf \"C:/Users/ThuPHT/.claude/skills/kvtm-social-creative-designer\")",
+      "mcp__nanobanana__generate_image",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\({k:v for k,v in d.items\\(\\) if 'mcp' in k.lower\\(\\) or 'banana' in k.lower\\(\\)}, indent=2\\)\\)\")",
+      "Read(//c/Users/ThuPHT/**)"
+    ]
+  }
+}

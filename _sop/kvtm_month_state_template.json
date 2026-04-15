@@ -1,0 +1,54 @@
+{
+  "month": "YYYY-MM",
+  "created_at": "",
+  "updated_at": "",
+  "current_step": "research",
+  "status": "in_progress",
+  "steps": {
+    "research": {
+      "status": "pending",
+      "output_path": "",
+      "notes": "",
+      "completed_at": ""
+    },
+    "plan": {
+      "status": "pending",
+      "output_path": "",
+      "notes": "",
+      "completed_at": ""
+    },
+    "caption": {
+      "status": "pending",
+      "output_path": "",
+      "posts_done": [],
+      "posts_pending": [],
+      "completed_at": ""
+    },
+    "creative": {
+      "status": "pending",
+      "banners": {},
+      "completed_at": ""
+    },
+    "publish": {
+      "status": "pending",
+      "posts_published": [],
+      "posts_pending": [],
+      "completed_at": ""
+    },
+    "moderate": {
+      "status": "pending",
+      "replies_drafted": [],
+      "winners_picked": [],
+      "completed_at": ""
+    },
+    "analyze": {
+      "status": "pending",
+      "output_path": "",
+      "dynamic_files_updated": false,
+      "completed_at": ""
+    }
+  },
+  "checkpoints_pending": [],
+  "blockers": [],
+  "notes_history": []
+}
